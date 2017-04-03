@@ -42,13 +42,13 @@ Some bugfixes and minor features:
 Rewrite that switches from list to data model. Smaller, more task specific threads.
 
 * Working About dialog.
-* Length of vinyl used.
-* Auto arrange (bin packing).
+* Reports length of vinyl used.
+* Auto arranges items (bin packing).
 * Run perimeter command.
-* Rotations/scaling on individual hpgl files.
+* Rotation/scaling on individual items.
 * Generate cutout boxes.
 * Tiling (QBrush) grid background
-* Run command on plot finish.
+* Run executable hook on plot finish.
 * Modal progress dialog.
 
 #### Unsorted ToDo:
