@@ -1,6 +1,6 @@
 ## localplot
 
-The shop now owns a barebones HPGL cutting program called [https://github.com/makerslocal/localplot localplot].
+The shop now owns a barebones HPGL cutting program called localplot.
 
 ## Install
 
