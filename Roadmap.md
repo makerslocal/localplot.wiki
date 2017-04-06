@@ -41,6 +41,7 @@ Some bugfixes and minor features:
 
 Rewrite that switches from list to data model. Smaller, more task specific threads.
 
+* Automatically attempt to parse non hpgl files (svg, dxf).
 * Working About dialog.
 * Reports length of vinyl used.
 * Auto arranges items (bin packing).
@@ -57,7 +58,6 @@ Rewrite that switches from list to data model. Smaller, more task specific threa
 * Color of cutout boxes added after the fact (they don't get highlighted).
 * Split large polygons into smaller ones for output.
 * Items on scene more visible?
-* Automatically attempt to parse non hpgl files (inkscape script, imagemagick, gimp?).
 * Export to USB plotter.
 * Export to printer.
 * Side rulers?
