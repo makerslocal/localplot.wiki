@@ -1,6 +1,6 @@
 ## localplot
 
-The shop now owns a barebones HPGL cutting program called localplot.
+The shop now owns a basic HPGL cutting program called localplot.
 
 ## Install
 
