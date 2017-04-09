@@ -4,7 +4,11 @@ The shop now owns a barebones HPGL cutting program called localplot.
 
 ## Install
 
-Compile from source with qmake or qtcreator. I haven't built any packages yet..
+Compile from source with qmake or qtcreator.
+
+Archlinux:
+
+    pacaur -y localplot-git
 
 ## Usage
 
