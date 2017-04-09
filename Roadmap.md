@@ -61,3 +61,8 @@ Rewrite that switches from list to data model. Smaller, more task specific threa
 * Export to USB plotter.
 * Export to printer.
 * Side rulers?
+* Open multiple files at once
+* Option to always auto-arrange on load.
+* Option to pack new item into existing static ones.
+* Ctrl -/+/0 for zoom levels.
+* "jog" to "run perimeter".
