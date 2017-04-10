@@ -57,6 +57,11 @@ Some bugfixes and minor features:
 
 #### Unsorted ToDo:
 
+* Alert user when SVG is malformed (no paths) and make general import errors more salient/modal.
+* Abort leaves pen down (pick up pen on cancel)
+* Return to origin button.
+* Select last item on deletion.
+* Fix glitchy listview selection.
 * Undo/redo.
 * Color of cutout boxes added after the fact (they don't get highlighted).
 * Split large polygons into smaller ones for output.
