@@ -1,6 +1,21 @@
 <!-- Where we're going, we don't need 5-eyes. -->
 ### Past
 
+#### v0.5.0
+
+Rewrite that switches from list to data model. Smaller, more task specific threads.
+
+* Automatically attempt to parse non hpgl files (svg, dxf).
+* Working About dialog.
+* Reports length of vinyl used.
+* Auto arranges items (bin packing).
+* Run perimeter command.
+* Rotation/scaling on individual items.
+* Generate cutout boxes.
+* Tiling (QBrush) grid background
+* Run executable hook on plot finish.
+* Modal progress dialog.
+
 #### v0.4.0
 
 Total rewrite based on storing HPGL data in QGraphicsScene rather than custom classes.
@@ -37,20 +52,8 @@ Some bugfixes and minor features:
 
 ### Future
 
-#### v0.5.0
+#### v0.5.1
 
-Rewrite that switches from list to data model. Smaller, more task specific threads.
-
-* Automatically attempt to parse non hpgl files (svg, dxf).
-* Working About dialog.
-* Reports length of vinyl used.
-* Auto arranges items (bin packing).
-* Run perimeter command.
-* Rotation/scaling on individual items.
-* Generate cutout boxes.
-* Tiling (QBrush) grid background
-* Run executable hook on plot finish.
-* Modal progress dialog.
 
 #### Unsorted ToDo:
 
